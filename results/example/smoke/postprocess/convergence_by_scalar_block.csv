@@ -1,0 +1,4 @@
+"block","parameters","max_rhat","min_ess_bulk","min_ess_tail","parameters_rhat_above_1_05"
+"beta",18,2.07606813859615,10,10,18
+"gamma",1,1.6533279580711,10,10,1
+"theta",60,1.46715538353418,10,10,31

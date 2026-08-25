@@ -1,0 +1,2 @@
+"mode","N","I","K","D","niter","nburn","thin","nchains","retained_draws_per_chain","engine"
+"smoke",60,6,4,2,100,50,5,2,10,"Rcpp full PK MCMC sweep"

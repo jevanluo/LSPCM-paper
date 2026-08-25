@@ -1,0 +1,27 @@
+Validated example environment
+=============================
+
+Validation date: 2026-08-25
+Operating system: Darwin 25.5.0 (Apple silicon)
+R: R version 4.3.1 Patched (2023-08-16 r84998)
+R platform: aarch64-apple-darwin20
+Rcpp: 1.1.0
+posterior: 1.6.1
+ggplot2: 3.5.1
+ggrepel: 0.9.3
+C++ compiler: clang++ -arch arm64
+C++ standard: -std=gnu++17
+
+Required runtime components
+===========================
+
+- R 4.3 or later
+- Rcpp
+- posterior
+- ggplot2
+- a working C++17 compiler configured for R
+
+ggrepel is optional but recommended for interaction-map label placement. The
+repository does not require NIMBLE. Package versions above document the
+environment used for the smoke and full-workflow checks; they are not intended
+as a lockfile for every operating system.
